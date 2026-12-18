@@ -11,6 +11,10 @@
 - [채용](https://twostepsahead.co.kr/careers/)
 - [OWNNEXT, 크리에이터 사업](https://twostepsahead.co.kr/ownnext/)
 
+## 공개 조사 자료
+
+- [외국인 체험단 관련 AI 답변 83건](https://twostepsahead.co.kr/research/crew-visit/)에서 2026년 12월 14~18일 측정 방법과 질문별 도메인 인용 기록을 확인할 수 있습니다.
+
 ## 일하는 방식
 
 1. 분석 (Plurank): 해외 고객이 AI와 검색에서 무엇을 묻는지 본다.

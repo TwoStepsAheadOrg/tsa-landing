@@ -409,6 +409,7 @@ export function HomePage() {
                 microwave.ai.kr
               </a>
               에 있습니다.
+              {" "}<a href="/research/crew-visit/">외국인 체험단 관련 AI 답변 83건의 출처 보기</a>
             </p>
           </div>
         </section>
