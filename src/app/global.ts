@@ -395,7 +395,7 @@ export const FLOW: { title: string; line: string; owner: Owner; chips: { name: s
     title: "분석",
     line: "해외 고객이 어디서 묻는지 확인",
     owner: "plurank",
-    chips: [{ name: "AI 검색 분석" }, { name: "경쟁사 분석" }],
+    chips: [{ name: "AI 검색 분석", href: "https://www.plurank.com/" }, { name: "경쟁사 분석" }],
   },
   {
     title: "선택",
@@ -409,11 +409,11 @@ export const FLOW: { title: string; line: string; owner: Owner; chips: { name: s
     owner: "microwave",
     chips: [
       { name: "레딧 광고" },
-      { name: "레딧 AMA" },
-      { name: "레딧 계정 운영" },
-      { name: "샤오홍슈" },
-      { name: "일본 인플루언서" },
-      { name: "방한 체험단" },
+      { name: "레딧 AMA", href: "https://reddit.microwave.ai.kr/cases/beauty-ama/" },
+      { name: "레딧 계정 운영", href: "https://reddit.microwave.ai.kr/services/official-account/" },
+      { name: "샤오홍슈 체험단", href: "https://microwave.ai.kr/guides/xiaohongshu-experience-group.html" },
+      { name: "일본 인플루언서", href: "https://microwave.ai.kr/guides/japan-influencer-experience-group.html" },
+      { name: "마이크로웨이브 크루 · 방한 체험단", href: "https://microwave.ai.kr/guides/foreign-tourist-marketing.html" },
       { name: "크리에이터 네트워크", href: "https://console.microwave.ai.kr/creators/en/" },
       { name: "퍼포먼스 광고" },
       { name: "틱톡샵 운영" },
@@ -425,7 +425,7 @@ export const FLOW: { title: string; line: string; owner: Owner; chips: { name: s
     line: "다시 보고 고치기",
     owner: "plurank",
     chips: [
-      { name: "GEO 최적화" },
+      { name: "GEO 최적화", href: "https://www.plurank.com/geo-agency" },
       { name: "다국어 SEO" },
       { name: "ChatGPT 광고", href: "https://plurank.com/chatgpt-ads" },
       { name: "데이터 기반 퍼포먼스 광고" },
@@ -476,7 +476,7 @@ export const FAQ: { q: string; a: string }[] = [
   },
   {
     q: "방한 인플루언서 체험단은 뭔가요?",
-    a: "한국에 살거나 여행 중인 해외 인플루언서가 매장을 방문하고 자기 나라 SNS에 후기를 올리는 캠페인입니다. 승인을 통과한 크리에이터만 참여하고, 지금은 계약 기업과만 진행합니다.",
+    a: "마이크로웨이브 크루는 한국에 거주하거나 방한 중인 외국인 크리에이터와 매장을 연결합니다. 매장이 직접 체험단을 모집하면 지원자 중 방문할 사람을 고릅니다. 중국어 안내와 방문 일정 조율, 샤오홍슈 게시 확인까지 맡기려면 운영 대행을 상담할 수 있습니다.",
   },
   {
     q: "틱톡샵이나 쇼피파이도 맡아 주나요?",
