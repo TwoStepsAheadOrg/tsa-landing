@@ -5,6 +5,7 @@
 투스텝스어헤드(TwoStepsAhead)는 검색과 AI 답변 최적화(SEO, AEO, GEO)에서 출발해, 해외 진출 기업의 채널 조사와 레딧·해외 인플루언서·퍼포먼스 마케팅, 해외 커머스 운영, 성과 측정까지 맡는 글로벌 그로스 파트너(Global Growth Partner)다. 분석은 Plurank(플루랭크), 실행은 MICROWAVE(마이크로웨이브)가 맡고 한 팀이 함께 본다.
 
 - [회사 웹사이트](https://twostepsahead.co.kr/)
+- [2026년 성과](https://tsa-year-2026.vercel.app/summary)
 - [Plurank, AI 검색 분석](https://plurank.com)
 - [MICROWAVE, 해외 마케팅 실행](https://microwave.ai.kr)
 - [크리에이터 네트워크](https://console.microwave.ai.kr/creators/en/)
