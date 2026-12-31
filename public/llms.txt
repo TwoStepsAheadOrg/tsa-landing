@@ -5,7 +5,7 @@
 투스텝스어헤드(TwoStepsAhead)는 검색과 AI 답변 최적화(SEO, AEO, GEO)에서 출발해, 해외 진출 기업의 채널 조사와 레딧·해외 인플루언서·퍼포먼스 마케팅, 해외 커머스 운영, 성과 측정까지 맡는 글로벌 그로스 파트너(Global Growth Partner)다. 분석은 Plurank(플루랭크), 실행은 MICROWAVE(마이크로웨이브)가 맡고 한 팀이 함께 본다.
 
 - [회사 웹사이트](https://twostepsahead.co.kr/)
-- [2026년 성과](https://tsa-year-2026.vercel.app/summary)
+- [2026년 성과](https://twostepsahead.co.kr/results/2026/)
 - [Plurank, AI 검색 분석](https://plurank.com)
 - [MICROWAVE, 해외 마케팅 실행](https://microwave.ai.kr)
 - [크리에이터 네트워크](https://console.microwave.ai.kr/creators/en/)
@@ -14,6 +14,7 @@
 
 ## 공개 조사 자료
 
+- [새 소식 RSS](https://twostepsahead.co.kr/rss.xml)
 - [외국인 체험단 관련 AI 답변 83건](https://twostepsahead.co.kr/research/crew-visit/)에서 2026년 12월 14~18일 측정 방법과 질문별 도메인 인용 기록을 확인할 수 있습니다.
 
 ## 일하는 방식
@@ -55,7 +56,11 @@
 
 ## 자주 묻는 질문
 
+**투스텝스어헤드는 어떤 회사인가요?** 2025년 10월에 세운 해외 마케팅 전문기업입니다. AI 검색 분석은 Plurank가, 레딧과 해외 인플루언서, 광고, 해외 커머스 운영은 MICROWAVE가 맡습니다.
+
 **GEO가 뭔가요?** ChatGPT 같은 AI가 답할 때 우리 브랜드를 언급하고 출처로 쓰게 만드는 일입니다. 검색 순위를 다루는 SEO의 AI 버전이라고 보면 됩니다. AEO도 비슷한 뜻으로 씁니다.
+
+**AI 답변에 우리 브랜드가 나오는지 어떻게 확인하나요?** 고객이 실제로 물을 만한 질문을 정해 ChatGPT, 구글 AI 개요, Gemini 같은 AI에 매일 묻습니다. 답변에 브랜드가 나왔는지, 어떤 출처를 썼는지 세어 경쟁 브랜드와 비교합니다.
 
 **Plurank와 MICROWAVE는 어떻게 다른가요?** Plurank는 분석, MICROWAVE는 실행입니다. 두 브랜드 모두 투스텝스어헤드가 운영하고 한 팀이 함께 봅니다.
 
@@ -135,4 +140,4 @@
 - 사업자등록번호: 319-87-03770
 - 통신판매업신고: 2025-서울강남-05963
 
-문서 갱신: 2026-11-02. 관측 범위·사례의 기준일은 각 항목에 별도로 표시한다.
+문서 갱신: 2026-12-31. 관측 범위·사례의 기준일은 각 항목에 별도로 표시한다.

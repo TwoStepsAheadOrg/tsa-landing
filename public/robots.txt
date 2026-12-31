@@ -1,13 +1,23 @@
+# 모든 검색엔진과 AI 수집기에 열어 둔다
 User-agent: *
 Allow: /
 
 User-agent: Googlebot
-Allow: /
-
 User-agent: Yeti
-Allow: /
-
 User-agent: Bingbot
+User-agent: Daum
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Google-Extended
+User-agent: Applebot
+User-agent: Applebot-Extended
 Allow: /
 
 Sitemap: https://twostepsahead.co.kr/sitemap.xml
+Sitemap: https://twostepsahead.co.kr/rss.xml
