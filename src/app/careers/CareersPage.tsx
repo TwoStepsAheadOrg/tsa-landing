@@ -6,6 +6,7 @@ import { SiteFooter } from '../components/SiteFooter';
 import { SiteNav } from '../components/SiteNav';
 import { Reveal } from '../components/anim/Reveal';
 import { trackEvent } from '@/lib/gtag';
+import { useReady } from '@/lib/useReady';
 import {
   fetchCareerJobs,
   submitCareerApplication,
@@ -155,6 +156,7 @@ function OpenRoles({ jobs, state, onApply }: { jobs: CareerJob[]; state: LoadSta
 export function CareersPage() {
   const [jobs, setJobs] = useState<CareerJob[]>([]);
   const [loadState, setLoadState] = useState<LoadState>('loading');
+  const ready = useReady();
   const [form, setForm] = useState<ApplicationForm>(initialForm);
   const [file, setFile] = useState<File | null>(null);
   const [submitState, setSubmitState] = useState<SubmitState>('idle');
@@ -439,7 +441,7 @@ export function CareersPage() {
                   </button>
                 </div>
               ) : (
-                <form onSubmit={submit} className="border-t border-[color:var(--lt-line)]" noValidate>
+                <form method="post" onSubmit={submit} className="border-t border-[color:var(--lt-line)]" noValidate>
                   <div className="grid gap-x-8 sm:grid-cols-2">
                     <label className="border-b border-[color:var(--lt-line)] py-5 sm:border-b-0">
                       <span className="font-dc-mono text-[10px] uppercase tracking-[0.14em] text-[color:var(--lt-mute-2)]">Name *</span>
@@ -499,7 +501,7 @@ export function CareersPage() {
 
                   <button
                     type="submit"
-                    disabled={busy}
+                    disabled={!ready || busy}
                     className="mt-5 inline-flex items-center gap-2 rounded-full bg-[color:var(--lt-purple)] px-7 py-3.5 font-dc-label text-[14px] font-semibold text-white transition-[transform,background-color] duration-300 hover:-translate-y-0.5 hover:bg-[#5c22d6] disabled:cursor-wait disabled:opacity-60"
                   >
                     {busy ? '접수 중입니다' : '지원서 제출'} <ArrowRight className="h-4 w-4" />

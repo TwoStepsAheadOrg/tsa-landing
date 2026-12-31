@@ -11,6 +11,7 @@ import {
   Sparkles,
 } from "lucide-react";
 import { trackEvent, trackAdsConversion } from "../lib/gtag";
+import { useReady } from "../lib/useReady";
 import {
   hashInquiryEmail,
   prepareInquiryConversion,
@@ -112,6 +113,7 @@ function CreatorContact() {
     _hp: "",
     topic: "사업모델을 함께 찾고 싶어요",
   };
+  const ready = useReady();
   const [form, setForm] = useState(initial);
   const [status, setStatus] = useState<
     "idle" | "sending" | "success" | "error"
@@ -208,7 +210,7 @@ function CreatorContact() {
               </button>
             </div>
           ) : (
-            <form onSubmit={submit}>
+            <form method="post" onSubmit={submit}>
               <h3>크리에이터 사업 상담</h3>
               <p className="on-form-note">* 필수 입력 항목</p>
               <div className="on-form-row">
@@ -308,7 +310,7 @@ function CreatorContact() {
               <button
                 className="on-button on-button-green on-submit"
                 type="submit"
-                disabled={status === "sending"}
+                disabled={!ready || status === "sending"}
               >
                 {status === "sending" ? "보내는 중…" : "사업 상담 보내기"}
                 <Send size={18} />
