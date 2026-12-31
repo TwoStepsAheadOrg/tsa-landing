@@ -12,6 +12,7 @@ export const BRAND_NAV = [
   { label: "일하는 방식", href: "#how" },
   { label: "시장", href: "#markets" },
   { label: "자주 묻는 질문", href: "#faq" },
+  { label: "언론보도", href: "/press/" },
 ];
 export const SERVICE_ITEMS = [
   {

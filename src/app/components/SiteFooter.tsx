@@ -18,6 +18,7 @@ export function SiteFooter() {
               MICROWAVE
             </a>
             <a href="/results/2026/">2026년 성과</a>
+            <a href="/press/">언론보도</a>
             <a href="/careers/">채용</a>
           </div>
         </div>
