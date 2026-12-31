@@ -93,7 +93,7 @@ python3 scripts/make-icons.py public
 ## 보존 원칙
 
 - 회사 제공자료의 관측 범위·사례에는 시점과 수행 범위를 표시합니다. 인용·상위노출·매출·전환 결과를 보장하지 않습니다.
-- 기업 영상 제작 확장, Pluora 학습·개발, 자체 플랫폼 운영을 각각의 실제 단계로 설명합니다.
+- 기업 영상 제작 확장, 자체 모델 Pluora 운영과 검증, 자체 플랫폼 운영을 각각의 실제 단계로 설명합니다.
 - `naver-site-verification`, canonical, GA4/Ads, 법인·연락처, 채용 API, 기존 공개 문서, AdMob `app-ads.txt`를 보존합니다.
 - 키보드 내비게이션, 충분한 대비, 모바일 가독성과 `prefers-reduced-motion`을 지원합니다.
 - API 키·webhook 값·지원자 개인정보를 클라이언트나 저장소에 포함하지 않습니다.
