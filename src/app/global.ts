@@ -460,8 +460,16 @@ export const MARKETS: { market: string; channel: string; what: string; owner: Ow
 /** 화면에 보이는 질문과 index.html의 FAQPage가 같아야 한다. */
 export const FAQ: { q: string; a: string }[] = [
   {
+    q: "투스텝스어헤드는 어떤 회사인가요?",
+    a: "2025년 10월에 세운 해외 마케팅 전문기업입니다. AI 검색 분석은 Plurank가, 레딧과 해외 인플루언서, 광고, 해외 커머스 운영은 MICROWAVE가 맡습니다.",
+  },
+  {
     q: "GEO가 뭔가요?",
     a: "ChatGPT 같은 AI가 답할 때 우리 브랜드를 언급하고 출처로 쓰게 만드는 일입니다. 검색 순위를 다루는 SEO의 AI 버전이라고 보면 됩니다. AEO도 비슷한 뜻으로 씁니다.",
+  },
+  {
+    q: "AI 답변에 우리 브랜드가 나오는지 어떻게 확인하나요?",
+    a: "고객이 실제로 물을 만한 질문을 정해 ChatGPT, 구글 AI 개요, Gemini 같은 AI에 매일 묻습니다. 답변에 브랜드가 나왔는지, 어떤 출처를 썼는지 세어 경쟁 브랜드와 비교합니다.",
   },
   {
     q: "Plurank와 MICROWAVE는 어떻게 다른가요?",

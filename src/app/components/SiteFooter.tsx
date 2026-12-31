@@ -17,6 +17,7 @@ export function SiteFooter() {
             <a href="https://microwave.ai.kr" target="_blank" rel="noopener">
               MICROWAVE
             </a>
+            <a href="/results/2026/">2026년 성과</a>
             <a href="/careers/">채용</a>
           </div>
         </div>
