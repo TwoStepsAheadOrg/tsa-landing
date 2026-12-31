@@ -21,3 +21,5 @@ Allow: /
 
 Sitemap: https://twostepsahead.co.kr/sitemap.xml
 Sitemap: https://twostepsahead.co.kr/rss.xml
+
+#DaumWebMasterTool:29f4c52c43cea4dd6417aaae3ba0b4ce2dc274e40dab62b4cf65398e32d0c3a4:4ifXcm0XH92IVHgVY28gPA==
