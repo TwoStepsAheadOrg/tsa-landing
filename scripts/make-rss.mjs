@@ -5,6 +5,7 @@ import { fileURLToPath } from 'node:url';
 
 const HOST = 'https://twostepsahead.co.kr';
 const PAGES = [
+  { url: '/press/', file: 'public/press/index.html', title: '투스텝스어헤드 언론보도', date: '2026-12-31T23:30:00+09:00' },
   { url: '/results/2026/', file: 'public/results/2026/index.html', title: '투스텝스어헤드의 2026년 성과', date: '2026-12-31T19:45:00+09:00' },
   { url: '/research/crew-visit/', file: 'public/research/crew-visit/index.html', title: '외국인 체험단을 물었을 때 AI는 어디를 인용했을까?', date: '2026-12-18T09:00:00+09:00' },
   { url: '/ownnext/', file: 'ownnext/index.html', title: 'OWNNEXT, 콘텐츠 다음은 당신의 사업', date: '2026-10-10T09:00:00+09:00' },

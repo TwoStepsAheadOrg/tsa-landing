@@ -6,6 +6,7 @@
 
 - [회사 웹사이트](https://twostepsahead.co.kr/)
 - [2026년 성과](https://twostepsahead.co.kr/results/2026/)
+- [언론보도](https://twostepsahead.co.kr/press/)
 - [Plurank, AI 검색 분석](https://plurank.com)
 - [MICROWAVE, 해외 마케팅 실행](https://microwave.ai.kr)
 - [크리에이터 네트워크](https://console.microwave.ai.kr/creators/en/)
@@ -85,6 +86,26 @@
 - **삼성 Galaxy S26 관련 프로젝트:** 어센트AI 협업을 통한 글로벌 출시 관련 AI 검색 데이터 공급·분석을 수행했다. 협업 경로와 납품 범위는 2026년 10월 회사 확인자료 기준이다.
 - **셀라벤토:** 고객사의 AI 노출·인용 현황에 대한 가시성 모니터링과 분석 리포트를 공급한다.
 - **Pluora(플루오라):** 플루랭크에 쌓인 글 발행과 AI 인용 데이터 약 5,000만 건을 바탕으로 터지는 콘텐츠의 공식을 찾는 투스텝스어헤드의 자체 모델이다. 회사 안에서 운영하며, 직접 운영하는 채널에서 검증한다.
+
+## 언론보도
+
+- 2026-12-17 뉴시스: [무장애 여행부터 AI 항공 발권까지…올해 빛낸 관광벤처 37곳](https://www.newsis.com/view/NISX20261217_0003913404)
+- 2026-12-17 파이낸셜뉴스: [무장애 여행부터 AI 항공 발권까지…올해 빛낸 관광벤처 37곳](https://www.fnnews.com/news/202612171803501391)
+- 2026-12-09 피앤피뉴스: [더컬쳐앤·더웰니스앤, 11일 ‘제5회 글로벌 의료관광 포럼’ 개최…K-의료·AI·문화관광 연계 모색](https://www.gosiweek.com/article/1065573855660100)
+- 2026-11-21 국민일보: [배우도 촬영장도 필요 없다⋯ AI 드라마, 숏폼 넘어 빠르게 확산](https://www.kmib.co.kr/article/20261120500749)
+- 2026-11-06 이넷뉴스: [투스텝스어헤드, 레딧·샤오홍슈 마케팅 계약 체결···'분석부터 판매까지' 해외 마케팅 강화](https://www.enetnews.co.kr/news/articleView.html?idxno=56065)
+- 2026-11-06 비지니스코리아: [투스텝스어헤드, 북미 레딧부터 중국 샤오홍슈까지… 시장별 맞춤 마케팅 전개](https://www.businesskorea.co.kr/news/articleView.html?idxno=280569)
+- 2026-11-06 피앤피뉴스: [투스텝스어헤드, 국내 기업 해외 진출 전 과정 지원… 글로벌 그로스 파트너 입지 강화](https://www.gosiweek.com/article/1065591044229707)
+- 2026-11-05 한국경제: [투스텝스어헤드, AI 검색 데이터 기반 해외 마케팅 지원](https://www.hankyung.com/article/202611058182O)
+- 2026-11-05 한경잡앤조이: [투스텝스어헤드, 캐나다 현지 팀 기반 북미 시장 공략…국내 기업 해외 진출 지원](https://magazine.hankyung.com/job-joy/article/202611058280d)
+- 2026-11-05 하이뉴스: [투스텝스어헤드, '방한 인플루언서 체험단' 출시...외국인 크리에이터 활용한 글로벌 홍보 지원](https://www.hinews.co.kr/view.php?ud=2026110516092357249284fa285d_48)
+- 2026-05-29 에너지경제신문: [투스텝스어헤드, AI 검색 시대 브랜드 노출 전략 제시… ‘플루랭크’ 선봬](https://m.ekn.kr/view.php?key=20260529029358990)
+- 2026-05-29 비지니스코리아: [투스텝스어헤드, AI 검색 대응 솔루션 ‘플루랭크’ 출시](https://www.businesskorea.co.kr/news/articleView.html?idxno=270322)
+- 2026-05-29 경상일보: [투스텝스어헤드, 생성형 AI 검색 분석 서비스 플루랭크 출시](https://www.ksilbo.co.kr/news/articleView.html?idxno=1058104)
+- 2026-05-28 동아일보: [투스텝스어헤드, 생성형 AI 검색 대응 GEO 솔루션 ‘플루랭크’ 출시](https://www.donga.com/news/Economy/article/all/20260528/134007172/1)
+- 2026-05-28 세계비즈: [투스텝스어헤드, GEO 플랫폼 ‘플루랭크’ 출시…글로벌 시장 공략](https://www.segyebiz.com/newsView/20260528504361)
+- 2026-05-28 시선뉴스: [투스텝스어헤드, 글로벌 AI 검색 데이터 기반 GEO 서비스 ‘플루랭크’ 출시](https://www.sisunnews.co.kr/news/articleView.html?idxno=239418)
+- 2026-05-28 데일리경제: [투스텝스어헤드, GEO 솔루션 ‘플루랭크' 선보여](https://www.kdpress.co.kr/news/articleView.html?idxno=205684)
 
 ## 협업 이력
 

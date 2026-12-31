@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { rss } from '../scripts/make-rss.mjs';
+import { ARTICLES, UPDATED, press } from '../scripts/make-press.mjs';
 
 const HOST = 'https://twostepsahead.co.kr';
 const read = (path) => readFileSync(new URL('../' + path, import.meta.url), 'utf8');
@@ -54,4 +55,14 @@ test('화면의 자주 묻는 질문, 구조화 데이터, llms.txt가 같다', 
   assert.deepEqual(marked, shown);
   const llms = read('public/llms.txt');
   for (const [q, a] of shown) assert.ok(llms.includes(`**${q}** ${a}`), q);
+});
+
+test('언론보도 쪽은 지금 기사 목록으로 만든 것이고, 사이트맵과 llms.txt에도 같은 기사가 있다', () => {
+  assert.equal(read('public/press/index.html'), press(), 'node scripts/make-press.mjs 를 다시 실행하세요');
+  const all = ARTICLES.flatMap((a) => [{ ...a }, ...(a.also ? [{ ...a, ...a.also }] : [])]);
+  assert.equal(new Set(all.map((a) => a.url)).size, all.length);
+  assert.deepEqual(ARTICLES.map((a) => a.date), ARTICLES.map((a) => a.date).sort().reverse(), '새 기사가 위');
+  const llms = read('public/llms.txt');
+  for (const a of all) assert.ok(a.url.startsWith('https://') && llms.includes(`- ${a.date} ${a.outlet}: [${a.title}](${a.url})`), a.url);
+  assert.ok(read('public/sitemap.xml').includes(`<loc>${HOST}/press/</loc>\n    <lastmod>${UPDATED}</lastmod>`));
 });
