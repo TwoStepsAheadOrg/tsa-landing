@@ -156,7 +156,7 @@ dialog.ny:focus-visible {
 .gx .brand-footer {
   padding-bottom: 96px;
 }
-/* 우측 하단 단추: 창을 닫은 뒤에도 언제든 2026년 성과를 다시 연다 */
+/* 우측 하단 단추: 창을 닫으면 나타나고, 언제든 2026년 성과를 다시 연다 */
 .yr-open {
   position: fixed;
   right: max(24px, env(safe-area-inset-right));
@@ -186,6 +186,17 @@ dialog.ny:focus-visible {
 }
 .yr-open:hover {
   background: #fffd8c;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .yr-pop {
+    animation: yr-pop 0.5s cubic-bezier(0.3, 1.5, 0.5, 1) backwards;
+  }
+}
+@keyframes yr-pop {
+  from {
+    opacity: 0;
+    transform: translateY(40px) scale(0.8);
+  }
 }
 @media (max-width: 700px) {
   .yr-open {
