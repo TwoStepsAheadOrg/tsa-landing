@@ -31,7 +31,7 @@ Outputs: favicon SVG/ICO/32px/48px, Apple touch icon, 192px/512px icons, 512px o
 
 ## Copy surfaces
 
-Keep visible copy, home metadata and JSON-LD, no-JavaScript content, `public/llms.txt`, webmanifest and the company PDF aligned. The company PDF has the stable public path `/TwoStepsAhead-Company.pdf`.
+The build prerenders the visible copy into the HTML (`src/prerender.tsx`), so the home page has no separate no-JavaScript text. Keep visible copy, home metadata and JSON-LD, `public/llms.txt`, webmanifest and the company PDF aligned. The company PDF has the stable public path `/TwoStepsAhead-Company.pdf`.
 
 Preserve the home/careers Naver verification, GA4 configuration, home Google Ads configuration, canonical URLs and contact details. The careers page uses its own metadata and canonical URL. Font preloads use only the self-hosted SemiBold font; body CSS supplies the font faces.
 

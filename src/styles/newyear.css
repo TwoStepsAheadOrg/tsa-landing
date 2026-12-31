@@ -1,4 +1,18 @@
 /* 2027 새해 인사 팝업 */
+/* 창이 열리기 직전까지 같은 어둠을 깔아 둔다(src/app/newyear-gate.js) */
+html.ny-wait {
+  overflow: hidden;
+}
+html.ny-wait::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  background: rgb(10 16 45 / 0.72);
+}
+html.ny-wait .yr-open {
+  visibility: hidden;
+}
 .ny {
   width: min(1180px, calc(100vw - 48px));
   height: min(800px, calc(100dvh - 48px));

@@ -3,43 +3,33 @@ import { X } from "lucide-react";
 import { BrandMark } from "./BrandMark";
 import { trackEvent } from "@/lib/gtag";
 
-/** 2026년 성과 창. UNTIL까지는 사이트에 들어올 때마다 창이 먼저 뜨고, 닫으면 우측 하단 단추로 바뀐다(대표 12/31) */
+/** 2026년 성과 창. 새해 기간에는 사이트에 들어올 때마다 창이 먼저 뜨고, 닫으면 우측 하단 단추로 바뀐다(대표 12/31).
+ *  띄울지 말지와 기간은 src/app/newyear-gate.js가 정한다 */
 const SITE = "https://tsa-year-2026.vercel.app";
-const UNTIL = Date.parse("2027-02-01T00:00:00+09:00");
-const DAY_KEY = "tsa_newyear_hide_on";
-const VISIT_KEY = "tsa_newyear_seen";
 
-const today = () => new Date(Date.now() + 9 * 3600 * 1000).toISOString().slice(0, 10);
-
-/** 우리 사이트의 다른 쪽에서 넘어왔거나 뒤로 가기로 돌아온 경우. 새로 고침과 주소 입력은 새로 들어온 것으로 본다 */
-function movedWithinSite() {
-  const [nav] = performance.getEntriesByType("navigation") as PerformanceNavigationTiming[];
-  if (nav?.type === "reload") return false;
-  return nav?.type === "back_forward" || document.referrer.startsWith(`${window.location.origin}/`);
-}
-
-function shouldShow() {
-  if (Date.now() >= UNTIL) return false;
-  const within = movedWithinSite();
-  // 다른 쪽에서 문의 칸처럼 정해진 자리로 온 사람은 막지 않는다
-  if (within && window.location.hash) return false;
-  try {
-    if (localStorage.getItem(DAY_KEY) === today()) return false;
-    return !(within && sessionStorage.getItem(VISIT_KEY));
-  } catch {
-    return !within;
+declare global {
+  interface Window {
+    __tsaNewYear?: { season: boolean; open: boolean; markSeen: () => void; hideToday: () => void };
   }
 }
 
+// 빌드할 때 본문을 미리 그리는 환경에는 화면이 없다
+const useScreenEffect = typeof window === "undefined" ? useEffect : useLayoutEffect;
+
 export function NewYearModal() {
   const dialog = useRef<HTMLDialogElement>(null);
-  const [open, setOpen] = useState<false | "auto" | "button">(() => (shouldShow() ? "auto" : false));
+  const [open, setOpen] = useState<false | "auto" | "button">(false);
   // 저절로 뜬 창을 닫는 순간에만 단추가 튀어나온다
   const [popped, setPopped] = useState(false);
 
-  // 첫 화면이 그려지기 전에 연다. 단추나 본문이 먼저 보였다가 가려지지 않는다
-  useLayoutEffect(() => {
-    if (open) dialog.current?.showModal();
+  // 화면에 그려지기 전에 끝나므로 단추나 본문이 먼저 보였다가 가려지지 않는다
+  useScreenEffect(() => {
+    if (window.__tsaNewYear?.open) setOpen("auto");
+  }, []);
+  useScreenEffect(() => {
+    if (!open) return;
+    dialog.current?.showModal();
+    document.documentElement.classList.remove("ny-wait");
   }, [open]);
 
   useEffect(() => {
@@ -61,25 +51,15 @@ export function NewYearModal() {
   }, [open]);
 
   const onClose = () => {
-    try {
-      sessionStorage.setItem(VISIT_KEY, "1");
-    } catch {
-      /* 저장을 막아 둔 브라우저에서는 들어올 때만 뜬다 */
-    }
+    window.__tsaNewYear?.markSeen();
     setPopped(open === "auto");
     setOpen(false);
   };
   const hideToday = () => {
-    try {
-      localStorage.setItem(DAY_KEY, today());
-    } catch {
-      /* 저장을 막아 둔 브라우저에서는 다음에 다시 뜬다 */
-    }
+    window.__tsaNewYear?.hideToday();
     trackEvent("newyear_popup_hide_today");
     dialog.current?.close();
   };
-
-  const newYear = Date.now() < UNTIL;
 
   return (
     <>
@@ -106,7 +86,7 @@ export function NewYearModal() {
           <div className="ny-in">
             <header className="ny-head">
               <div>
-                <h2 id="ny-title">{newYear ? "새해 복 많이 받으세요" : "투스텝스어헤드의 2026년"}</h2>
+                <h2 id="ny-title">{window.__tsaNewYear?.season ? "새해 복 많이 받으세요" : "투스텝스어헤드의 2026년"}</h2>
                 <p>투스텝스어헤드가 2026년에 이룬 일을 보여 드립니다.</p>
               </div>
               <button type="button" className="ny-x" aria-label="닫기" onClick={() => dialog.current?.close()}>
