@@ -390,6 +390,19 @@ export const OWNERS: Record<Owner, { name: string; role: string; url: string }> 
 };
 
 /** 일하는 흐름. 실제 순서라서 번호를 붙이고, 4 다음은 다시 1로 돈다. 서비스는 짧은 이름표로만 보여 준다. */
+/** Plurank 실제 사례(대표 12/31). 고객 이름은 넣지 않는다. 지난 결과로만 쓰고 순위를 약속하지 않는다 */
+export const PLURANK_PROOF = {
+  title: ["구글 1면 맨 위,", "AI 추천 첫 번째."],
+  line: "출판할 곳을 추천해 달라고 물었을 때 한 출판사가 나온 자리입니다. 6주 사이 AI 답변에 나오는 횟수도 두 배 넘게 늘었습니다.",
+  times: "2.3배",
+  metric: "하루 평균 AI 노출",
+  steps: [
+    { when: "11월", value: 16.5 },
+    { when: "12월", value: 38.3 },
+  ],
+  basis: "출판 질문 30개를 구글 AI 개요, Gemini, ChatGPT에 물어 센 하루 평균입니다. 2026년 11월 16~17일과 12월 8~31일을 비교했고, 구글 화면은 12월 31일 기준입니다.",
+};
+
 export const FLOW: { title: string; line: string; owner: Owner; chips: { name: string; href?: string }[] }[] = [
   {
     title: "분석",

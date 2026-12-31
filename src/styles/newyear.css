@@ -90,6 +90,7 @@ dialog.ny:focus-visible {
   white-space: nowrap;
 }
 .ny-foot a {
+  margin-left: auto;
   font-weight: 700;
   text-decoration: underline;
   text-underline-offset: 0.24em;
@@ -148,5 +149,56 @@ dialog.ny:focus-visible {
   .ny-foot button,
   .ny-foot a {
     min-height: 34px;
+  }
+}
+
+/* 쪽 맨 끝에서 우측 하단 단추가 바닥글을 가리지 않게 */
+.gx .brand-footer {
+  padding-bottom: 96px;
+}
+/* 우측 하단 단추: 창을 닫은 뒤에도 언제든 2026년 성과를 다시 연다 */
+.yr-open {
+  position: fixed;
+  right: max(24px, env(safe-area-inset-right));
+  bottom: max(24px, env(safe-area-inset-bottom));
+  z-index: 40;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  height: 52px;
+  padding: 0 22px 0 18px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--yellow, #f5f36a);
+  color: #161b32;
+  font: inherit;
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+  box-shadow: 0 6px 24px rgb(6 9 19 / 0.28);
+  cursor: pointer;
+}
+.yr-open svg {
+  width: 20px;
+  height: 20px;
+  color: #244ce9;
+}
+.yr-open:hover {
+  background: #fffd8c;
+}
+@media (max-width: 700px) {
+  .yr-open {
+    right: 16px;
+    bottom: max(16px, env(safe-area-inset-bottom));
+    height: 46px;
+    padding: 0 16px 0 13px;
+    gap: 8px;
+    font-size: 14px;
+  }
+}
+@media print {
+  .yr-open {
+    display: none;
   }
 }
