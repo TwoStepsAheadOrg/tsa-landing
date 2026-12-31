@@ -42,6 +42,8 @@ function StoryFilm({ story }: { story: Story }) {
       el.pause();
       return;
     }
+    // 미리 그려 둔 본문에는 소리 끔 설정이 빠져 있어 자동 재생이 막힌다
+    el.muted = true;
     // 장면을 정하고, 컷 0.35초 전에 위 글자를 먼저 내린다. 지금 카드 밑줄(--p)은 장면 안에서 지난 비율
     const n = film.captions.length;
     let frame = 0;
