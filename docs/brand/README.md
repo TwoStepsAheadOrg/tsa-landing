@@ -41,7 +41,7 @@ Preserve the home/careers Naver verification, GA4 configuration, home Google Ads
 - The Galaxy S26 data-supply/analysis project was performed through Ascent AI collaboration; do not describe it as a direct Samsung contract or official partnership.
 - NextEp, Telling and RIN are own content/platform examples. RIN is an AI virtual character.
 - Enterprise brand video and AI-model content production is an expansion with scope agreed per project.
-- Pluora is in learning/development, not an available prediction product.
+- Pluora (플루오라) is our own model, in operation on about 50 million Plurank records (owner decision, 2026-12-31). It is used in-house: do not present it as a product customers can buy, and do not quote an accuracy figure.
 - Community marketing follows the relevant community rules and includes required advertising relationship disclosures.
 - Revenue/growth figures from the removed financial slide are not reused.
 

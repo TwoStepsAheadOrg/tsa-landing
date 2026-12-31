@@ -136,7 +136,7 @@ function ProjectDetails({ project }: { project: Project }) {
         <p>{INSTAGRAM_CASE.sourceNote}</p>
         <div className="ws-reel-links">{INSTAGRAM_CASE.reels.map((reel) => <a key={reel.href} href={reel.href} target="_blank" rel="noopener noreferrer">{reel.title}<ArrowUpRight size={16} aria-hidden="true" /><span className="sr-only"> (새 탭)</span></a>)}</div>
       </div>}
-      {project.id === "plurank" && <p className="ws-detail-note">Plurank는 AI 답변의 언급과 인용을 관측하는 서비스입니다. 콘텐츠의 인용 가능성 예측을 위한 Pluora는 별도로 학습·개발 중입니다.</p>}
+      {project.id === "plurank" && <p className="ws-detail-note">Plurank는 AI 답변의 언급과 인용을 관측하는 서비스입니다. 여기에 쌓인 데이터를 바탕으로 터지는 콘텐츠의 공식을 찾는 자체 모델 Pluora(플루오라)를 함께 운영합니다.</p>}
       <a className="ws-dialog-visit" href={project.href} target="_blank" rel="noopener noreferrer">{project.cta}<ArrowUpRight size={20} aria-hidden="true" /><span className="sr-only"> (새 탭)</span></a>
     </>
   );
