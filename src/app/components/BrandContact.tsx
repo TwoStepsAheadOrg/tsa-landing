@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { useReady } from "@/lib/useReady";
 import type { FormEvent } from "react";
 import { Check, ChevronDown, Send } from "lucide-react";
 import { BRAND, INTEREST_OPTIONS } from "../brand";
@@ -21,6 +22,7 @@ export function BrandContact({
 }: {
   interest: { value: string; revision: number };
 }) {
+  const ready = useReady();
   const [form, setForm] = useState(initial);
   const [status, setStatus] = useState<
     "idle" | "sending" | "success" | "error"
@@ -108,7 +110,7 @@ export function BrandContact({
               </button>
             </div>
           ) : (
-            <form onSubmit={submit}>
+            <form method="post" onSubmit={submit}>
               <h3>문의 내용을 남겨 주세요.</h3>
               <p className="required-note">* 필수 입력 항목</p>
               <div className="form-row">
@@ -205,7 +207,7 @@ export function BrandContact({
               <button
                 className="brand-button primary send-button"
                 type="submit"
-                disabled={status === "sending"}
+                disabled={!ready || status === "sending"}
               >
                 {status === "sending" ? "보내는 중…" : "문의 보내기"}
                 <Send size={17} />
