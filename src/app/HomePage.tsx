@@ -10,6 +10,7 @@ import { PartnerMarquee } from "./components/PartnerMarquee";
 import { HeroGlobe } from "./components/HeroGlobe";
 import { StoryOverlay } from "./components/StoryOverlay";
 import { NewYearModal } from "./components/NewYearModal";
+import { PlurankProof } from "./components/PlurankProof";
 import { trackEvent } from "@/lib/gtag";
 import { isSectionSent, setInquiryIntentFromLink, trackOpenAiSection } from "@/lib/oaiq";
 import type { SectionKey } from "@/lib/oaiq";
@@ -268,7 +269,6 @@ export function HomePage() {
 
   return (
     <div className="gx" id="top">
-      <NewYearModal />
       <GxNav />
       <main id="main-content">
         <section className="gx-hero" id="gx-hero" aria-labelledby="gx-hero-title">
@@ -401,6 +401,12 @@ export function HomePage() {
               </p>
             </div>
 
+            <PlurankProof>
+              <a className="gx-button gx-proof-cta" href="#contact" onClick={() => ask("geo", "plurank_proof")}>
+                무료 진단 받기
+              </a>
+            </PlurankProof>
+
             <p className="gx-how-more">
               자세한 내용은{" "}
               <a href="https://plurank.com" target="_blank" rel="noopener" onClick={() => trackEvent("brand_site_open", { brand: "plurank" })}>
@@ -473,6 +479,7 @@ export function HomePage() {
         <BrandContact interest={interest} />
       </main>
       <SiteFooter />
+      <NewYearModal />
     </div>
   );
 }

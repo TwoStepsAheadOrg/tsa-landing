@@ -1120,6 +1120,142 @@ body:has(.gx) {
   border-bottom: 1px solid #c7cbd4;
 }
 
+.gx .gx-proof + .gx-how-more {
+  margin-top: 40px;
+}
+
+/* Plurank 실제 사례: 로고의 계단 두 칸을 노출 수 높이로 세운다 */
+.gx-proof {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 420px);
+  column-gap: 64px;
+  margin-top: 72px;
+  padding: 56px 56px 40px;
+  border-radius: 20px;
+  background: var(--blue);
+  color: #fff;
+}
+.gx-proof-copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+.gx-proof-tag {
+  font-size: 15px;
+  font-weight: 700;
+  color: #f5f36a;
+}
+.gx-proof h3 {
+  margin-top: 14px;
+  font-size: clamp(32px, 4.4vw, 56px);
+  font-weight: 700;
+  line-height: 1.16;
+  letter-spacing: -0.045em;
+}
+.gx-proof h3 span {
+  display: block;
+}
+.gx-proof-line {
+  margin-top: 20px !important;
+  max-width: 30em;
+  font-size: 17px;
+  line-height: 1.7;
+  color: #e3e9ff;
+}
+.gx-proof .gx-proof-cta {
+  margin-top: 28px;
+  background: #fff;
+  color: var(--ink);
+}
+.gx-proof-chart {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+}
+.gx-proof-times {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+}
+.gx-proof-times strong {
+  font-size: clamp(56px, 6vw, 80px);
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.055em;
+}
+.gx-proof-times span {
+  font-size: 16px;
+  font-weight: 600;
+  color: #e3e9ff;
+}
+.gx-proof-steps {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: end;
+  height: 260px;
+  margin-top: 24px;
+}
+.gx-proof-steps div {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 16px 18px;
+  background: rgb(255 255 255 / 0.2);
+  transform-origin: bottom;
+}
+.gx-proof-steps div:last-child {
+  background: #f5f36a;
+  color: var(--ink);
+}
+.gx-proof-steps b {
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.035em;
+}
+.gx-proof-steps span {
+  font-size: 15px;
+  font-weight: 600;
+}
+.gx-proof-basis {
+  grid-column: 1 / -1;
+  margin-top: 36px !important;
+  font-size: 13px;
+  line-height: 1.6;
+  color: #cdd7ff;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .gx-proof-steps div {
+    clip-path: inset(100% 0 0);
+    transition: clip-path 0.7s cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+  .gx-proof-steps div:last-child {
+    transition-duration: 1s;
+    transition-delay: 0.45s;
+  }
+  .gx-proof.is-seen .gx-proof-steps div {
+    clip-path: inset(0);
+  }
+}
+@media (max-width: 900px) {
+  .gx-proof {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 40px;
+    padding: 36px 24px 28px;
+    border-radius: 16px;
+  }
+  .gx-proof-line {
+    font-size: 16px;
+  }
+  .gx-proof-steps {
+    height: 220px;
+  }
+  .gx-proof-basis {
+    margin-top: 0 !important;
+  }
+}
+
 /* 시장별 채널 */
 .gx-markets {
   background: var(--mist);
